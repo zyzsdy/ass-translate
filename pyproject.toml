@@ -1,0 +1,18 @@
+[project]
+name = "ass-translate"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "pysrt>=1.1.2",
+    "requests>=2.32.5",
+    "textual>=6.8.0",
+    "tomlkit>=0.13.3",
+]
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.17.0",
+    "textual-dev>=1.8.0",
+]
